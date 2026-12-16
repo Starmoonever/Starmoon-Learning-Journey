@@ -1,0 +1,16 @@
+# 本地原始资料、完整教材和私有草稿
+/大学学习资料/
+/workspace/
+
+# 本地协作说明和整理计划
+/AGENTS.md
+/PLAN.md
+
+# 本地开发环境和临时文件
+.venv/
+__pycache__/
+.uv-cache/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
