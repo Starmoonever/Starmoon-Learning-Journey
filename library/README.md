@@ -1,6 +1,6 @@
 # 课程与书架
 
-[首页](../README.md) · [我的学习过程](../JOURNEY.md)
+[首页](../README.md) · [我的学习过程](../README.md#我的学习过程) · [笔记与课件](../notes/README.md)
 
 [数学基础](#数学基础) · [概率与统计](#概率与统计) · [经济学](#经济学) · [优化与决策](#优化与决策) · [计算机与人工智能](#计算机与人工智能)
 
@@ -136,6 +136,8 @@
 
 ### 数理统计
 
+[第 1–8 章课件](../notes/README.md#数理统计) · [数理统计笔记 PDF](../notes/数理统计/数理统计笔记.pdf)
+
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
@@ -157,6 +159,8 @@
 - **配套笔记**　Crab《数理统计笔记》（2023 年），根据王兆军、邹长亮的《数理统计教程》整理。
 
 ### 随机过程
+
+[按讲次查找讲义与幻灯片](../notes/README.md#随机过程)
 
 <table>
   <tr>
@@ -185,6 +189,8 @@
 | 13–15 | 马尔可夫链蒙特卡洛、模拟退火、马尔可夫决策过程与强化学习 |
 
 ### 随机分析
+
+[查看第 1–17 讲的讲义与幻灯片](../notes/README.md#随机分析)
 
 赵尉辰《Stochastic Calculus》，共 14 份讲义和 5 份幻灯片。第 1、5 讲各有两种材料。
 
@@ -241,6 +247,8 @@
 
 ### 计量经济学
 
+[伍德里奇计量笔记 PDF](../notes/计量经济学/伍德里奇计量笔记-Starmoon.pdf)
+
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
@@ -264,6 +272,8 @@
 
 ### 数理经济学
 
+[查看各讲课件与 CES 函数专题](../notes/README.md#数理经济学)
+
 方森辉的《数理经济学》课件共 10 讲，另有一份 CES 函数专题材料。
 
 | 讲次 | 主题 |
@@ -282,6 +292,8 @@
 
 ### 数据结构与算法
 
+[阅读算法笔记 PDF](../notes/数据结构与算法/algorithms-notes.pdf) · [查看笔记目录](../notes/README.md#数据结构与算法) · [GitHub 笔记与 Python 实现](https://github.com/Starmoonever/data-structures-and-algorithms-notes)
+
 <img src="../assets/covers/hello-algo.jpg" height="188" alt="Hello 算法封面"><br>
 <strong>Hello 算法</strong><br>
 靳宇栋（Krahets） · Python 语言版 · 1.3.0
@@ -289,6 +301,8 @@
 **配套资料**　《数据结构与算法笔记》，共 59 页，涵盖常用数据结构、搜索与排序、分治、回溯、动态规划和贪心算法。第 44 页起用 0-1 背包和完全背包对照两种状态转移。
 
 ### 数据挖掘与机器学习
+
+[查看 12 份课件的章节目录](../notes/README.md#数据挖掘与机器学习)
 
 课程材料共 12 份，包含王林的 Python 数据分析与机器学习课件。
 
@@ -301,6 +315,8 @@
 
 ### 深度学习
 
+[GitHub 章节实验与学习笔记 · DL_STUDY](https://github.com/Starmoonever/DL_STUDY)
+
 <img src="../assets/covers/dive-into-deep-learning.jpg" height="188" alt="动手学深度学习扉页"><br>
 <strong>动手学深度学习</strong><br>
 Aston Zhang、Zachary C. Lipton、Mu Li、Alexander J. Smola<br>
@@ -310,4 +326,4 @@ PyTorch 版 · 2.0.0
 
 书目和版本依据所用资料的封面、扉页及版权页整理。封面缩略图用于识别对应版本，相关作品的著作权归各自权利人所有。
 
-[回到书架顶部](#课程与书架) · [我的学习过程](../JOURNEY.md)
+[回到书架顶部](#课程与书架) · [我的学习过程](../README.md#我的学习过程)
