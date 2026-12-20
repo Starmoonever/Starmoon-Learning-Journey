@@ -20,7 +20,13 @@
 
 [我的学习过程](JOURNEY.md)这是我的自传，记录我的人生经历与感悟。
 
-[课程与书架](library/README.md)是我学习过的、我认为有意义的书籍与课程，[笔记与课件](notes/README.md)是我学习过的课程课件、我的笔记等内容。[学习项目](#学习项目)收录了我做的编程练习和实验。
+[课程与书架](library/README.md)是我学习过的、我认为有意义的书籍与课程。
+
+[笔记与课件](notes/README.md)是我学习过的课程课件、我的笔记等内容。
+
+[学习项目](#学习项目)收录了我做的编程练习和实验。
+
+[实习项目](#实习项目)介绍我在两段实习中参与的链上数据分析和网约公交调度项目。
 
 后续我会陆续补充学习路线和新的项目，也会记录实习中遇到的问题与收获。
 
@@ -50,3 +56,14 @@
 | --- | --- |
 | [数据结构与算法学习笔记](https://github.com/Starmoonever/data-structures-and-algorithms-notes) | 结合《Hello 算法》整理常用数据结构与复杂度分析笔记，用 Python 练习排序、回溯和动态规划。 |
 | [DL_STUDY](https://github.com/Starmoonever/DL_STUDY) | 跟着《动手学深度学习》用 PyTorch 实现线性回归、卷积神经网络和 Transformer，记录在 Windows 下如何配置数据路径和多进程加载。 |
+
+### 实习项目
+
+#### 数据分析实习 · 北京韦伯思睿科技有限公司
+
+- [**EtherVision**](https://github.com/Starmoonever/EtherVision) 采集 Aave、Compound 等借贷协议的链上数据，回放用户的历史仓位，分析资产价格波动对清算风险的影响。
+- [**Uniswap V3 价格与 Tick 计算**](https://github.com/Starmoonever/uniswap_tickcalculate_myself) 结合交易量和流动性变化，沿 Tick 边界分段计算交易后的价格，并与链上记录对照。
+
+#### 算法实习 · 天津联才科技发展有限公司
+
+- [**RideWeave**](https://github.com/Starmoonever/RideWeave) 为网约公交选择接单后路线成本增加最少的车辆，优化乘客接送顺序，并通过仿真回放分析候车时间和车辆行驶里程。
