@@ -6,6 +6,8 @@
 
 <p align="center"><em>天地是万物众生的客舍，光阴是古往今来的过客。</em></p>
 
+<p align="center"><a href="https://starmoonever.github.io/"><strong>Starmoon 个人主页</strong></a></p>
+
 ## 从一枚公平的硬币说起
 
 不断抛掷一枚公平的硬币，**正正反（HHT）和反正正（THH），哪个序列更可能先出现？**
